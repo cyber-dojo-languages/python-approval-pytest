@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/python_pytest:273b970@sha256:57633f08a6a05ba290fa390aa162e06ce92fab0a9094059467407b939e1f0436
+FROM ghcr.io/cyber-dojo-languages/python_pytest:6fd61c2@sha256:2de1cb7ace4a60585caef1849c8be47bf5a18dec8bbc776c26acccd7e24d5dc2
 LABEL maintainer=jon@jaggersoft.com
 
 # https://github.com/approvals/ApprovalTests.Python
